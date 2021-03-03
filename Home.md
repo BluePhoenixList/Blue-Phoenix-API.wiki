@@ -24,6 +24,7 @@ A URL principal da API é:
   username: String,
   _id: String,
   avatar: String,
+  votes: Array?,
   data: {
     votos: Number,
     descricao: String?,
@@ -38,6 +39,24 @@ A URL principal da API é:
   }
 }
 ~~~
+
+| Elementos   | Tipo | Descrição   |
+| ----------- | ---- | ----------- |
+|   username  |String| O nome do bot|
+|   _id       |String|O mesmo id passado no parâmetro
+|   avatar    |String|O avatar do bot |
+| votes | Array? | Retorna um array de objetos { User } de todos os usuários que votaram nesse bot |
+| data | Object | Toda a data desse bot |
+| data.votos | Number | A quantidade de bots |
+| data.descricao | String? | A descrição do bot |
+| data.descricao_curta | String? | A descrição curta do bot |
+| data.linguagem | String | A linguagem do bot |
+| data.id_do_dono | String | O id do dono do bot |
+| data.tags | Array?String?null | As tags do bot |
+| data.prefixo | String | O prefixo do bot |
+| data.website | String? | A URL do site do bot |
+| data.suporte | String? | A URL do servidor de suporte do bot|
+| data.banner | String? | A URL da imagem do banner do bot |
 
 #### Pegar informações de um user:
 * `GET` https://bluephoenixlist/api/user/{id}
