@@ -36,7 +36,7 @@ Com a sua Key você poderá atualizar as informações do seu bot para gerar uma
     descricao_curta: String?,
     linguagem: String,
     id_do_dono: String,
-    tags: Array?,
+    tags: Array | String | null,
     prefixo: String,
     website: String?,
     suporte: String?,
@@ -60,6 +60,6 @@ Com a sua Key você poderá atualizar as informações do seu bot para gerar uma
   id: String,
   avatar: String,
   bio: String?,
-  bots: [Array]?
+  bots: Array?
 }
 ~~~
