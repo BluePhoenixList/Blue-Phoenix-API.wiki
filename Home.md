@@ -29,10 +29,18 @@ Com a sua Key você poderá atualizar as informações do seu bot para gerar uma
 {
   username: String,
   id: String,
-  votos: Number,
-  descricao: String?,
-  descricao_curta: String?,
-  id_do_dono: Number
+  avatar: String,
+  data: {
+    votos: Number,
+    descricao: String?,
+    descricao_curta: String?,
+    linguagem: String,
+    id_do_dono: String,
+    tags: Array?,
+    prefixo: String,
+    website: String?,
+    suporte: String?
+  }
 }
 ~~~
 
