@@ -40,6 +40,7 @@ Com a sua Key você poderá atualizar as informações do seu bot para gerar uma
     prefixo: String,
     website: String?,
     suporte: String?
+    banner: String?
   }
 }
 ~~~
