@@ -19,6 +19,11 @@ Com a sua Key você poderá atualizar as informações do seu bot para gerar uma
 
 #### Pegar informações de um bot
 * `GET` https://bluephoenixlist/api/bot/{id}
+
+| Parâmetros  | Descrição   |
+| ----------- | ----------- |
+|     id      | O id do bot que está sendo buscado.        |
+
 * Retornará um objeto parecido com esse:
 ~~~javascript
 {
@@ -33,8 +38,13 @@ Com a sua Key você poderá atualizar as informações do seu bot para gerar uma
 
 #### Pegar informações de um user:
 * `GET` https://bluephoenixlist/api/user/{id}
-* Retornará um objeto parecido com esse
+
+| Parâmetros  | Descrição   |
+| ----------- | ----------- |
+|     ID      | O id do usuário que está sendo buscado.        |
+
 * No parâmetro `bots` retornará um array de bots com o objeto acima ou então `null` se o user não tiver bots.
+* Retornará um objeto parecido com esse:
 ~~~javascript
 {
   username: String,
