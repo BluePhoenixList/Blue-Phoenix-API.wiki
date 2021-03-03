@@ -33,3 +33,14 @@ Como a sua Key você poderá atualizar as informações do seu bot para gerar um
   shards: Number?
 }
 ~~~
+
+#### Pegar informações de um user:
+* `GET` https://bluephoenixlist/api/user/{id}
+* Retornará um objeto parecido com esse
+~~~javascript
+{
+  username: String,
+  id: String,
+  bots: [Array]?
+}
+~~~
