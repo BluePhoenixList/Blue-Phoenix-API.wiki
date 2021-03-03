@@ -27,10 +27,7 @@ Como a sua Key você poderá atualizar as informações do seu bot para gerar um
   votos: Number,
   descricao: String?,
   descricao_curta: String?,
-  id_do_dono: Number,
-  guilds: Number?,
-  users: Number?,
-  shards: Number?
+  id_do_dono: Number
 }
 ~~~
 
