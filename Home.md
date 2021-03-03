@@ -12,3 +12,6 @@ Para algumas requisições você precisará de uma key para poder efetuar a requ
 `A38zJskeo8sjemxhc63jsndk92jsmlskfu2920djcnslso`
 
 Como a sua Key você poderá atualizar as informações do seu bot para gerar uma Key você precisa [clicar aqui](https://google.com)
+
+#### Pegar informações de um bot
+`GET`
