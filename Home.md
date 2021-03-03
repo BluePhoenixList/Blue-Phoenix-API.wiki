@@ -20,7 +20,7 @@ A URL principal da API é:
 
 * Retornará um objeto parecido com esse:
 ~~~javascript
-{
+Bot {
   username: String,
   _id: String,
   avatar: String,
@@ -45,7 +45,7 @@ A URL principal da API é:
 |   username  |String| O nome do bot|
 |   _id       |String|O mesmo id passado no parâmetro
 |   avatar    |String|O avatar do bot |
-| votes | Array? | Retorna um array de objetos { User } de todos os usuários que votaram nesse bot |
+| votes | Array? | Retorna um array ou um objeto(s) { User } de todos os usuários que votaram nesse bot |
 | data | Object | Toda a data desse bot |
 | data.votos | Number | A quantidade de bots |
 | data.descricao | String? | A descrição do bot |
@@ -68,7 +68,7 @@ A URL principal da API é:
 * No parâmetro `bots` retornará um array de bots com o objeto acima ou então `null` se o user não tiver bots.
 * Retornará um objeto parecido com esse:
 ~~~javascript
-{
+User {
   username: String,
   _id: String,
   avatar: String,
@@ -76,3 +76,10 @@ A URL principal da API é:
   bots: Array?
 }
 ~~~
+| Elementos | Tipo  | Descrição   |
+| --------- | ------| ------------|
+|     username      | String | O id do bot que está sendo buscado. |
+| _id | String | O mesmo id passado pelo parâmetro |
+| avatar | String | O avatar do user |
+| bio | String? | A biografia do perfil do user |
+| bots | Array?Object?null | Retorna um array ou um objeto(s) { Bot } de todos os bots do user |
