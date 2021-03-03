@@ -37,7 +37,7 @@ Como a sua Key você poderá atualizar as informações do seu bot para gerar um
 #### Pegar informações de um user:
 * `GET` https://bluephoenixlist/api/user/{id}
 * Retornará um objeto parecido com esse
-* No parâmetro `bots` retornará um array de bots com o objeto acima ou então null se o user não tiver bots.
+* No parâmetro `bots` retornará um array de bots com o objeto acima ou então `null` se o user não tiver bots.
 ~~~javascript
 {
   username: String,
