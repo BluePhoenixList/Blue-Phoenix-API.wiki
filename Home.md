@@ -22,7 +22,7 @@ A URL principal da API é:
 ~~~javascript
 {
   username: String,
-  id: String,
+  _id: String,
   avatar: String,
   data: {
     votos: Number,
@@ -51,7 +51,7 @@ A URL principal da API é:
 ~~~javascript
 {
   username: String,
-  id: String,
+  _id: String,
   avatar: String,
   bio: String?,
   bots: Array?
