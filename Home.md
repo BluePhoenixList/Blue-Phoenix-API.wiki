@@ -1,0 +1,14 @@
+# Blue Phoenix API
+##### Veja aqui a documentação e como usar a API da botlist [Blue Phoenix](https://bluephoenixlist.tk)
+
+### Documentação da API Rest
+
+#### Referência
+A URL principal da API é:
+`https://bluephoenixlist/api`
+
+#### API Key
+Para algumas requisições você precisará de uma key para poder efetuar a requisição a key será parecida com essa:
+`A38zJskeo8sjemxhc63jsndk92jsmlskfu2920djcnslso`
+
+Como a sua Key você poderá atualizar as informações do seu bot para gerar uma Key você precisa [clicar aqui](https://google.com)
