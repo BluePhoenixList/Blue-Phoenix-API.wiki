@@ -24,7 +24,7 @@ Bot {
   username: String,
   _id: String,
   avatar: String,
-  votes: Array?,
+  votes: Array | Object | null,
   data: {
     votos: Number,
     descricao: String?,
@@ -73,7 +73,7 @@ User {
   _id: String,
   avatar: String,
   bio: String?,
-  bots: Array?
+  bots: Array | Object | null
 }
 ~~~
 | Elementos | Tipo  | Descrição   |
