@@ -58,6 +58,8 @@ Com a sua Key você poderá atualizar as informações do seu bot para gerar uma
 {
   username: String,
   id: String,
+  avatar: String,
+  bio: String?,
   bots: [Array]?
 }
 ~~~
