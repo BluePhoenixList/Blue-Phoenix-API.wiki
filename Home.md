@@ -50,7 +50,7 @@ Com a sua Key você poderá atualizar as informações do seu bot para gerar uma
 
 | Parâmetros  | Descrição   |
 | ----------- | ----------- |
-|     ID      | O id do usuário que está sendo buscado.        |
+|     id      | O id do usuário que está sendo buscado.        |
 
 * No parâmetro `bots` retornará um array de bots com o objeto acima ou então `null` se o user não tiver bots.
 * Retornará um objeto parecido com esse:
