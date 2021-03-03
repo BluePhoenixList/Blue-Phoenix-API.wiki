@@ -13,7 +13,7 @@ A URL principal da API é:
 Para algumas requisições `POST` você precisará de uma Key para poder efetuar a requisição a Key será parecida com essa:
 * `A38zJskeo8sjemxhc63jsndk92jsmlskfu2920djcnslso`
 
-Como a sua Key você poderá atualizar as informações do seu bot para gerar uma Key você precisa [clicar aqui](https://bluephoenixlist/api)
+Com a sua Key você poderá atualizar as informações do seu bot para gerar uma Key você precisa [clicar aqui](https://bluephoenixlist/api)
 
 ### EndPoints
 
