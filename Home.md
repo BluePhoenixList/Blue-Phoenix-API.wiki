@@ -7,7 +7,7 @@
 A URL principal da API é:
 * https://bluephoenixlist/api
 
-> Os tipos marcados com `?` será do tipo marcado ou então `null`
+**Os tipos marcados com `?` será do tipo marcado ou então `null`**
 
 ### EndPoints
 
