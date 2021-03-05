@@ -24,7 +24,7 @@ Bot {
   username: String,
   _id: String,
   avatar: String,
-  votes: Array | Object | null,
+  votes: Array?,
   data: {
     votos: Number,
     descricao: String?,
@@ -52,7 +52,7 @@ Bot {
 | data.descricao_curta | String? | A descrição curta do bot |
 | data.linguagem | String | A linguagem do bot |
 | data.id_do_dono | String | O id do dono do bot |
-| data.tags | Array?String?null | As tags do bot |
+| data.tags | Array? | As tags do bot |
 | data.prefixo | String | O prefixo do bot |
 | data.website | String? | A URL do site do bot |
 | data.suporte | String? | A URL do servidor de suporte do bot|
@@ -72,7 +72,7 @@ User {
   _id: String,
   avatar: String,
   bio: String?,
-  bots: Array | Object | null
+  bots: Array?
 }
 ~~~
 | Elementos | Tipo  | Descrição   |
@@ -81,4 +81,4 @@ User {
 | _id | String | O mesmo id passado pelo parâmetro |
 | avatar | String | O avatar do user |
 | bio | String? | A biografia do perfil do user |
-| bots | Array?Object?null | Retorna um array ou um objeto(s) { Bot } de todos os bots do user |
+| bots | Array? | Retorna um array ou um objeto(s) { Bot } de todos os bots do user |
