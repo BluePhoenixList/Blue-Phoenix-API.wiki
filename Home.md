@@ -45,7 +45,7 @@ Bot {
 |   username  |String| O nome do bot|
 |   _id       |String|O mesmo id passado no parâmetro
 |   avatar    |String|O avatar do bot |
-| votes | Array? | Retorna um array ou um objeto(s) { User } de todos os usuários que votaram nesse bot |
+| votes | Array? | Retorna um array de objetos { User } de todos os usuários que votaram nesse bot |
 | data | Object | Toda a data desse bot |
 | data.votos | Number | A quantidade de bots |
 | data.descricao | String? | A descrição do bot |
@@ -81,4 +81,4 @@ User {
 | _id | String | O mesmo id passado pelo parâmetro |
 | avatar | String | O avatar do user |
 | bio | String? | A biografia do perfil do user |
-| bots | Array? | Retorna um array ou um objeto(s) { Bot } de todos os bots do user |
+| bots | Array? | Retorna um array de objetos { Bot } de todos os bots do user |
